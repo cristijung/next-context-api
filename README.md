@@ -1,2 +1,2 @@
-# next-context-api
-código modelo explicar
+# Código modelo
+## Next.js + ContextAPI
